@@ -1,0 +1,43 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    height:100vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+
+    background:url("img/monster.png") center/cover no-repeat;
+    font-family:Arial,sans-serif;
+}
+
+.container{
+    text-align:center;
+}
+
+h1{
+    color:#39ff14;
+    font-size:5rem;
+    text-shadow:0 0 20px #39ff14;
+}
+
+button{
+    margin-top:30px;
+    padding:15px 50px;
+    font-size:1.5rem;
+    font-weight:bold;
+    background:black;
+    color:#39ff14;
+    border:3px solid #39ff14;
+    border-radius:50px;
+    cursor:pointer;
+    transition:.3s;
+}
+
+button:hover{
+    box-shadow:0 0 20px #39ff14;
+    transform:scale(1.05);
+}

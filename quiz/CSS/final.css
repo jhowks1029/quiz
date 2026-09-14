@@ -1,0 +1,41 @@
+.final{
+  width:100%;
+  height:100vh;
+
+  display:flex;
+  flex-direction:column;
+
+  justify-content:center;
+  align-items:center;
+
+  gap:30px;
+}
+
+.final h1{
+  font-size:60px;
+}
+
+.final h2{
+  font-size:40px;
+}
+
+.reiniciar{
+  width:260px;
+  height:70px;
+
+  border:none;
+  border-radius:40px;
+
+  background:#00ff88;
+
+  font-size:25px;
+  font-weight:bold;
+
+  cursor:pointer;
+
+  transition:0.3s;
+}
+
+.reiniciar:hover{
+  transform:scale(1.05);
+}

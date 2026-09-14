@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>Quiz Monster</title>
+
+  <link rel="stylesheet" href="../CSS/style.css">
+  <link rel="stylesheet" href="../CSS/button.css">
+  <link rel="stylesheet" href="../CSS/final.css">
+</head>
+<body>
+
+  <div class="container">
+
+    <h1 class="titulo">QUE MONSTER É ESSE?</h1>
+
+    <!-- LADO ESQUERDO -->
+    <div class="lado">
+
+      <button class="botao red" onclick="responder(this)">
+        JUICE
+      </button>
+
+      <button class="botao green" onclick="responder(this)">
+        MONSTER
+      </button>
+
+    </div>
+
+
+    <!-- CENTRO -->
+    <div class="centro">
+
+      <img
+        class="monster"
+        src="../img/monster.png"
+        alt="Monster"
+      >
+
+    </div>
+
+
+    <!-- LADO DIREITO -->
+    <div class="lado">
+
+      <button class="botao blue" onclick="responder(this)">
+        MANGO LOCO
+      </button>
+
+      <button class="botao yellow" onclick="responder(this)">
+        ULTRA MANGO
+      </button>
+
+    </div>
+
+
+    <div id="resultado" class="resultado"></div>
+
+  </div>
+
+  <script src="../index.js"></script>
+
+</body>
+</html>
